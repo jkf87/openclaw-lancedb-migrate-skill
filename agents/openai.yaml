@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenClaw LanceDB Migrate"
+  short_description: "Migrate OpenClaw SQLite memory to LanceDB."
+  default_prompt: "Set up OpenClaw memory-lancedb, migrate existing memory-core SQLite memories into LanceDB, and verify the result."
